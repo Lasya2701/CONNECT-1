@@ -1,0 +1,94 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+    /* CONNECT Brand Identity Color Tokens */
+    --connect-midnight: #101D35;
+    --connect-deep-navy: #172A43;
+    --connect-slate-blue: #263F65;
+    --connect-steel-blue: #A8B9D2;
+
+    --connect-powder-blue: #CFE5F7;
+    --connect-ice-blue: #DDF1FA;
+    --connect-pale-blue: #EAF4FC;
+    --connect-light-ice: #F0F8FC;
+
+    --connect-warm-ivory: #F4F3EF;
+    --connect-soft-white: #F5F8FB;
+    --connect-pure-white: #FFFFFF;
+
+    --connect-text-primary: #172033;
+    --connect-text-secondary: #737C8B;
+    --connect-border: #E4E6EA;
+    --connect-muted-green: #37866A;
+    --connect-muted-red: #C45D61;
+  }
+
+  .dark {
+    --connect-text-primary: #F5F8FB;
+    --connect-text-secondary: #A8B9D2;
+    --connect-border: #263F65;
+  }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--connect-text-primary);
+    background-color: var(--connect-warm-ivory);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  .dark body {
+    color: #F5F8FB;
+    background-color: #101D35;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Refined minimalist scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(38, 63, 101, 0.22);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(38, 63, 101, 0.42);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(168, 185, 210, 0.25);
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgba(168, 185, 210, 0.45);
+}

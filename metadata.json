@@ -1,0 +1,6 @@
+{
+  "name": "CONNECT",
+  "description": "Real-time connection-gated social messaging platform combining WhatsApp messaging simplicity with Instagram-inspired discovery and profiles.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
